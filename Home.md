@@ -5,3 +5,6 @@ Download the GravitySim.jar file. This program can be run by double-clicking the
 If you have an older version of Java installed, you can compile this on your own machine. Simply navigate in the terminal/console to the src folder of the downloaded zip, and run `javac Start.java`. Simply run `java Start` afterwards to run the program
 
 
+# How is the program actually used
+By default, the program starts with a model of the solar system, including all the planets and our moon. Here are the basic controls:
+* Click and drag to pan
