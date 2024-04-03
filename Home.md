@@ -8,3 +8,9 @@ If you have an older version of Java installed, you can compile this on your own
 # How is the program actually used
 By default, the program starts with a model of the solar system, including all the planets and our moon. Here are the basic controls:
 * Click and drag to pan
+* Scroll to zoom
+* Spacebar to pause/unpause
+
+Clicking on a celestial body selects it, providing information on the body. Using the directional arrow keys also allows you to cycle through all the celestial bodies, as actually clicking the planets is not always easy. 
+
+Various actions can be done by pressing the indicated keys on the controls list on the left side of the window. They should be hopefully self-explanatory, except for the reference frame thing which will be looked at later.
