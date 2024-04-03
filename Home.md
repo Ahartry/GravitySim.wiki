@@ -14,3 +14,5 @@ By default, the program starts with a model of the solar system, including all t
 Clicking on a celestial body selects it, providing information on the body. Using the directional arrow keys also allows you to cycle through all the celestial bodies, as actually clicking the planets is not always easy. 
 
 Various actions can be done by pressing the indicated keys on the controls list on the left side of the window. They should be hopefully self-explanatory, except for the reference frame thing which will be looked at later.
+
+Six of the actions that have keybinds also have corresponding buttons on the top of the window, for ease of access. There is no difference between pressing the button and pressing the key. Buttons that are greyed out can only be used if a celestial body is selected, and pressing it otherwise will not perform the action.
